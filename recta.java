@@ -10,13 +10,13 @@ import org.firstinspires.ftc.teamcode.pedro.Constants;
 import org.firstinspires.ftc.teamcode.pedro.linea;
 ///aqui se importa la clase java en este caso linea y en el otro esta Paths
 
-@Autonomous(name = "Autonomo Pedro", group = "Pedro")
+@Autonomous(name = "Autonomo recta", group = "Pedro")
 public class recta extends OpMode {
 
     private final PoseFactory poseFactory = PoseFactory.degrees();
     private Follower follower;
     private linea paths;//esta linea se cambia para nuevo codigo
-    private final Pose startPose = poseFactory.of(56, 10.6, 90);
+    private final Pose startPose = poseFactory.of(56, 9, 90);
 
     @Override
     public void init() {
